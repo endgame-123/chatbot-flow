@@ -2,9 +2,6 @@
 
 A visual chatbot conversation flow builder built with React and React Flow.
 
-## Live Demo
-https://chatbot-flow-brown.vercel.app/
-
 ## Features
 - Drag and drop message nodes onto the canvas
 - Connect nodes using source and target handles
