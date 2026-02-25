@@ -1,16 +1,32 @@
-# React + Vite
+# Chatbot Flow Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A visual chatbot conversation flow builder built with React and React Flow.
 
-Currently, two official plugins are available:
+## Live Demo
+https://chatbot-flow-builder.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Drag and drop message nodes onto the canvas
+- Connect nodes using source and target handles
+- Edit node message text from the settings panel
+- Flow validation before saving
 
-## React Compiler
+## Tech Stack
+- React.js
+- React Flow 
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Setup Instructions
+```bash
+git clone https://github.com/endgame-123/chatbot-flow.git
+cd chatbot-flow-builder
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Use
+1. Drag a "Message Node" from the left to the canvas.
+2. Connect nodes using the circular handles.
+3. Click on a node to edit its message from the settings panel.
+4. Click "Save Changes" to validate the flow.
+5. The app checks whether more than one node has no incoming connection.
